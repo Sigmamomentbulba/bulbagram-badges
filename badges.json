@@ -1,0 +1,25 @@
+{
+  "info": {
+    "username": "IceSigma",
+    "title": "BulbaGram",
+    "description": "Самый лучший клиент телеграмма!"
+  },
+  "badges": [
+    {
+      "id": 7998804874,
+      "role": "developer",
+      "title": "Создатель BulbaGram",
+      "description": "Разработчик клиента **BulbaGram**",
+      "emoji_id": 5217822164362739968,
+      "url": "https://t.me/IceSigma"
+    },
+    {
+      "id": 1670348803,
+      "role": "supporter",
+      "title": "Легенда",
+      "description": "Модератор ХЕНКАЛИ",
+      "emoji_id": 5778576917049380632,
+      "url": "https://t.me/Shaxmat3"
+    }
+  ]
+}
