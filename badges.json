@@ -11,7 +11,7 @@
       "title": "Создатель BulbaGram",
       "description": "Разработчик клиента **BulbaGram**",
       "emoji_id": 5217822164362739968,
-      "url": "https://t.me/IceSigma"
+      "url": ""
     },
     {
       "id": 1670348803,
@@ -20,6 +20,30 @@
       "description": "Модератор ХЕНКАЛИ",
       "emoji_id": 5296791786709098578,
       "url": ""
-    }
+    },
+    {
+      "id": 1589943303,
+      "role": "supporter",
+      "title": "Свин",
+      "description": "Свинотопотам🐷",
+      "emoji_id": 5431353386970658763,
+      "url": ""
+    },
+    {
+      "id": 6142883302,
+      "role": "supporter",
+      "title": "Люличкер",
+      "description": "Босс Люлички☠️☠️☠️",
+      "emoji_id": 5220181900999544591,
+      "url": ""
+    },
+    {
+      "id": 5177525105,
+      "role": "supporter",
+      "title": "Крутой",
+      "description": "Хз чё писать",
+      "emoji_id": 5334603549206653829,
+      "url": ""
+    },
   ]
 }
