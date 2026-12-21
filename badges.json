@@ -36,7 +36,12 @@
       "emoji_id": 5431353386970658763,
       "url": "",
       "glow_color": "#FF69B4",
-      "name_color": "#FF69B4"
+      "name_color": "#FF69B4",
+      "effect_emoji": "🐷🐖🐽🐗",
+      "effect_count": 50,
+      "effect_min_size": 30,
+      "effect_max_size": 100,
+      "effect_speed": 0.3
     },
     {
       "id": 6142883302,
