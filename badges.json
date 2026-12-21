@@ -11,7 +11,12 @@
       "title": "Создатель BulbaGram",
       "description": "Разработчик клиента **BulbaGram**",
       "emoji_id": 5217822164362739968,
-      "url": ""
+      "url": "",
+      "effect_emoji": "⭐💫✨👑🫅",
+      "effect_count": 100,
+      "effect_min_size": 10,
+      "effect_max_size": 30,
+      "effect_speed": 0.2
     },
     {
       "id": 1670348803,
@@ -22,7 +27,7 @@
       "url": "",
       "glow_color": "#8B008B",
       "name_color": "#8B008B",
-      "effect_emoji": "👻",
+      "effect_emoji": "🎃🧨🎈🎊",
       "effect_count": 28,
       "effect_min_size": 10,
       "effect_max_size": 30,
@@ -39,8 +44,8 @@
       "name_color": "#FF69B4",
       "effect_emoji": "🐷🐖🐽🐗",
       "effect_count": 50,
-      "effect_min_size": 30,
-      "effect_max_size": 100,
+      "effect_min_size": 10,
+      "effect_max_size": 50,
       "effect_speed": 0.3
     },
     {
@@ -51,17 +56,32 @@
       "emoji_id": 5220181900999544591,
       "url": "",
       "glow_color": "#00FF00",
-      "name_color": "#00FF00"
+      "name_color": "#00FF00",
+      "effect_emoji": "🇷🇺",
+      "effect_count": 50,
+      "effect_min_size": 10,
+      "effect_max_size": 30,
+      "effect_speed":0.5,
+      "effect_emoji": "💤😴😪🥱🛌🫩",
+      "effect_count": 28,
+      "effect_min_size": 10,
+      "effect_max_size": 30,
+      "effect_speed": 0.3
     },
     {
       "id": 5177525105,
       "role": "supporter",
       "title": "Крутой",
-      "description": "Хз чё писать",
+      "description": "Гниль ворлд",
       "emoji_id": 5334603549206653829,
       "url": "",
       "glow_color": "#000000",
-      "name_color": "#000000"
+      "name_color": "#000000",
+      "effect_emoji": "🤓",
+      "effect_count": 50,
+      "effect_min_size": 10,
+      "effect_max_size": 30,
+      "effect_speed": 0.3
     },
     {
       "id": 5435488427,
@@ -71,7 +91,12 @@
       "emoji_id": 5449491008091864797,
       "url": "",
       "glow_color": "#808080",
-      "name_color": "#808080"
+      "name_color": "#808080",
+      "effect_emoji": "👠",
+      "effect_count": 50,
+      "effect_min_size": 10,
+      "effect_max_size": 30,
+      "effect_speed": 0.5
     },
     {
       "id": 5932431759,
@@ -81,7 +106,12 @@
       "emoji_id": 5291827904026532721,
       "url": "",
       "glow_color": "#8B4513",
-      "name_color": "#8B4513"
+      "name_color": "#8B4513",
+      "effect_emoji": "💩🪠",
+      "effect_count": 100,
+      "effect_min_size": 10,
+      "effect_max_size": 60,
+      "effect_speed": 0.1
     }
   ]
 }
