@@ -12,11 +12,6 @@
       "description": "Разработчик клиента **BulbaGram**",
       "emoji_id": 5217822164362739968,
       "url": "",
-      "effect_emoji": "👑",
-      "effect_count": 28,
-      "effect_min_size": 1,
-      "effect_max_size": 3,
-      "effect_speed": 1.0
     },
     {
       "id": 1670348803,
@@ -26,7 +21,12 @@
       "emoji_id": 5296721284820936065,
       "url": "",
       "glow_color": "#8B008B",
-      "name_color": "#8B008B"
+      "name_color": "#8B008B",
+      "effect_emoji": "🍔🍕🌭",
+      "effect_count": 28,
+      "effect_min_size": 1,
+      "effect_max_size": 3,
+      "effect_speed": 1.0
     },
     {
       "id": 1589943303,
