@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "changelog": "• Много чего плагины могут делать\n• Добавлен вход по сессии Telethon\n• Добавлен экспорт аккаунтов как TData\n• Добавлено разделение аккаунтов на группы\n• Добавлен локальный выход с аккаунта",
-  "url": "https://github.com/Sigmamomentbulba/bulbagram-badges/releases/download/1.0.2/BulbaGram.exe"
+  "version": "1.0.3",
+  "changelog": "• Добавлен спуфинг Mini Apps\n• Люличка манит",
+  "url": "https://github.com/Sigmamomentbulba/bulbagram-badges/releases/download/1.0.3/BulbaGram.exe"
 }
